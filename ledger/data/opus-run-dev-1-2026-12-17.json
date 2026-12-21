@@ -1,0 +1,133 @@
+{
+  "runId": "dev-1",
+  "start": "2026-12-16",
+  "end": "2026-12-18",
+  "pulledAt": "2026-12-17T03:29:01.983Z",
+  "byModel": {
+    "results": [
+      {
+        "model": "anthropic/claude-opus-5.5",
+        "total_cost": 0.058074,
+        "market_cost": 0.055324,
+        "input_tokens": 9016,
+        "output_tokens": 713,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 250,
+        "request_count": 5,
+        "p90_ttft_ms": null,
+        "p90_tps": null,
+        "http_failure_pct": 0,
+        "malformed_response_pct": 0,
+        "rate_limit_pct": 0,
+        "cache_hit_pct": 0
+      }
+    ]
+  },
+  "byTag": {
+    "results": [
+      {
+        "tag": "agent-customer",
+        "total_cost": 0.031438,
+        "market_cost": 0.029788,
+        "input_tokens": 5242,
+        "output_tokens": 441,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 0,
+        "request_count": 3,
+        "p90_ttft_ms": null,
+        "p90_tps": null,
+        "http_failure_pct": 0,
+        "malformed_response_pct": 0,
+        "rate_limit_pct": 0,
+        "cache_hit_pct": 0
+      },
+      {
+        "tag": "agent-negotiation",
+        "total_cost": 0.026636,
+        "market_cost": 0.025536,
+        "input_tokens": 3774,
+        "output_tokens": 272,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 250,
+        "request_count": 2,
+        "p90_ttft_ms": null,
+        "p90_tps": null,
+        "http_failure_pct": 0,
+        "malformed_response_pct": 0,
+        "rate_limit_pct": 0,
+        "cache_hit_pct": 0
+      },
+      {
+        "tag": "env-development",
+        "total_cost": 0.058074,
+        "market_cost": 0.055324,
+        "input_tokens": 9016,
+        "output_tokens": 713,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 250,
+        "request_count": 5,
+        "p90_ttft_ms": null,
+        "p90_tps": null,
+        "http_failure_pct": 0,
+        "malformed_response_pct": 0,
+        "rate_limit_pct": 0,
+        "cache_hit_pct": 0
+      },
+      {
+        "tag": "hbs-poc",
+        "total_cost": 0.058074,
+        "market_cost": 0.055324,
+        "input_tokens": 9016,
+        "output_tokens": 713,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 250,
+        "request_count": 5,
+        "p90_ttft_ms": null,
+        "p90_tps": null,
+        "http_failure_pct": 0,
+        "malformed_response_pct": 0,
+        "rate_limit_pct": 0,
+        "cache_hit_pct": 0
+      },
+      {
+        "tag": "pass-opus",
+        "total_cost": 0.058074,
+        "market_cost": 0.055324,
+        "input_tokens": 9016,
+        "output_tokens": 713,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 250,
+        "request_count": 5,
+        "p90_ttft_ms": null,
+        "p90_tps": null,
+        "http_failure_pct": 0,
+        "malformed_response_pct": 0,
+        "rate_limit_pct": 0,
+        "cache_hit_pct": 0
+      },
+      {
+        "tag": "run-dev-1",
+        "total_cost": 0.058074,
+        "market_cost": 0.055324,
+        "input_tokens": 9016,
+        "output_tokens": 713,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 250,
+        "request_count": 5,
+        "p90_ttft_ms": null,
+        "p90_tps": null,
+        "http_failure_pct": 0,
+        "malformed_response_pct": 0,
+        "rate_limit_pct": 0,
+        "cache_hit_pct": 0
+      }
+    ]
+  }
+}

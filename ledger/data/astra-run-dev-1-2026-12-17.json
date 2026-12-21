@@ -1,0 +1,1 @@
+{"results":[{"model":"openai/gpt-6.3-astra","total_cost":0.036272,"market_cost":0.032672,"input_tokens":2459,"output_tokens":325,"cached_input_tokens":0,"cache_creation_input_tokens":0,"reasoning_tokens":0,"request_count":8}]}

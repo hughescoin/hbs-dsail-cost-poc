@@ -1,0 +1,8 @@
+.env*
+.workflow*/
+app/.well-known/workflow/
+notes/
+tests/
+*.tsbuildinfo
+*.log
+AGENTS.md

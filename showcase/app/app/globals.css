@@ -1,0 +1,266 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --ink: #1e1e1e;
+  --parchment: #f7f5f0;
+  --crimson: #a51c30;
+  --crimson-deep: #7a1426;
+
+  --background: var(--parchment);
+  --foreground: var(--ink);
+  --card: #ffffff;
+  --card-foreground: var(--ink);
+  --popover: #ffffff;
+  --popover-foreground: var(--ink);
+  --primary: var(--crimson);
+  --primary-foreground: #ffffff;
+  --secondary: #efebe3;
+  --secondary-foreground: var(--ink);
+  --muted: #efebe3;
+  --muted-foreground: #5e5a55;
+  --accent: #efebe3;
+  --accent-foreground: var(--ink);
+  --destructive: #a51c30;
+  --destructive-foreground: #ffffff;
+  --border: #e3ded5;
+  --input: #d6d0c5;
+  --ring: var(--crimson);
+
+  --link: var(--crimson);
+  --emphasis: var(--crimson-deep);
+
+  --chart-1: #a51c30;
+  --chart-2: #4a5a6a;
+  --chart-3: #293352;
+  --chart-4: #b07d2b;
+  --chart-5: #5b7f5b;
+
+  --phase-1: #ebc3ca;
+  --phase-2: #d3808f;
+  --phase-3: #a51c30;
+  --phase-4: #7a1426;
+  --phase-5: #4f0e1a;
+  --phase-1-fg: #1e1e1e;
+  --phase-2-fg: #1e1e1e;
+  --phase-3-fg: #ffffff;
+  --phase-4-fg: #ffffff;
+  --phase-5-fg: #ffffff;
+  --phase-oneshot: #b07d2b;
+  --phase-oneshot-fg: #1e1e1e;
+  --phase-other: #293352;
+  --phase-other-fg: #ffffff;
+  --local-runs: #4a5a6a;
+  --local-runs-fg: #ffffff;
+
+  --radius: 0.375rem;
+  --sidebar: var(--parchment);
+  --sidebar-foreground: var(--ink);
+  --sidebar-primary: var(--crimson);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #efebe3;
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-border: #e3ded5;
+  --sidebar-ring: var(--crimson);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    --ink: #f3efe8;
+    --background: #141212;
+    --foreground: #f3efe8;
+    --card: #1d1a1a;
+    --card-foreground: #f3efe8;
+    --popover: #1d1a1a;
+    --popover-foreground: #f3efe8;
+    --primary: #d2485c;
+    --primary-foreground: #141212;
+    --secondary: #262222;
+    --secondary-foreground: #f3efe8;
+    --muted: #262222;
+    --muted-foreground: #aaa39a;
+    --accent: #262222;
+    --accent-foreground: #f3efe8;
+    --destructive: #d2485c;
+    --destructive-foreground: #141212;
+    --border: #322d2d;
+    --input: #3d3737;
+    --ring: #d2485c;
+    --link: #d2485c;
+    --emphasis: #e8808f;
+
+    --chart-1: #d2485c;
+    --chart-2: #8fa3b7;
+    --chart-3: #8c9bd0;
+    --chart-4: #d2a24c;
+    --chart-5: #8db88d;
+
+    --phase-1: #f2c6cd;
+    --phase-2: #e8909f;
+    --phase-3: #db5e73;
+    --phase-4: #c73d55;
+    --phase-5: #a8304a;
+    --phase-1-fg: #141212;
+    --phase-2-fg: #141212;
+    --phase-3-fg: #141212;
+    --phase-4-fg: #ffffff;
+    --phase-5-fg: #ffffff;
+    --local-runs: #8fa3b7;
+    --local-runs-fg: #141212;
+    --phase-oneshot: #d2a24c;
+    --phase-oneshot-fg: #141212;
+    --phase-other: #8c9bd0;
+    --phase-other-fg: #141212;
+
+    --sidebar: #141212;
+    --sidebar-foreground: #f3efe8;
+    --sidebar-primary: #d2485c;
+    --sidebar-primary-foreground: #141212;
+    --sidebar-accent: #262222;
+    --sidebar-accent-foreground: #f3efe8;
+    --sidebar-border: #322d2d;
+    --sidebar-ring: #d2485c;
+  }
+}
+
+.dark {
+  --ink: #f3efe8;
+  --background: #141212;
+  --foreground: #f3efe8;
+  --card: #1d1a1a;
+  --card-foreground: #f3efe8;
+  --popover: #1d1a1a;
+  --popover-foreground: #f3efe8;
+  --primary: #d2485c;
+  --primary-foreground: #141212;
+  --secondary: #262222;
+  --secondary-foreground: #f3efe8;
+  --muted: #262222;
+  --muted-foreground: #aaa39a;
+  --accent: #262222;
+  --accent-foreground: #f3efe8;
+  --destructive: #d2485c;
+  --destructive-foreground: #141212;
+  --border: #322d2d;
+  --input: #3d3737;
+  --ring: #d2485c;
+  --link: #d2485c;
+  --emphasis: #e8808f;
+
+  --chart-1: #d2485c;
+  --chart-2: #8fa3b7;
+  --chart-3: #8c9bd0;
+  --chart-4: #d2a24c;
+  --chart-5: #8db88d;
+
+  --phase-1: #f2c6cd;
+  --phase-2: #e8909f;
+  --phase-3: #db5e73;
+  --phase-4: #c73d55;
+  --phase-5: #a8304a;
+  --phase-1-fg: #141212;
+  --phase-2-fg: #141212;
+  --phase-3-fg: #141212;
+  --phase-4-fg: #ffffff;
+  --phase-5-fg: #ffffff;
+  --local-runs: #8fa3b7;
+  --local-runs-fg: #141212;
+  --phase-oneshot: #d2a24c;
+  --phase-oneshot-fg: #141212;
+  --phase-other: #8c9bd0;
+  --phase-other-fg: #141212;
+
+  --sidebar: #141212;
+  --sidebar-foreground: #f3efe8;
+  --sidebar-primary: #d2485c;
+  --sidebar-primary-foreground: #141212;
+  --sidebar-accent: #262222;
+  --sidebar-accent-foreground: #f3efe8;
+  --sidebar-border: #322d2d;
+  --sidebar-ring: #d2485c;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-source-serif), 'Source Serif 4', ui-serif, Georgia, serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-link: var(--link);
+  --color-emphasis: var(--emphasis);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 6px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-variant-numeric: tabular-nums;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-serif;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  .eyebrow {
+    /* Plain CSS, not @apply: v0's in-browser Tailwind minifies "tracking-[0.14em] text-primary"
+       into one invalid class and drops every style on the page. */
+    @apply text-sm font-semibold text-primary;
+    letter-spacing: 0.14em;
+    font-variant-caps: all-small-caps;
+  }
+}

@@ -1,0 +1,22 @@
+.env*
+.vercel
+
+# dependencies & build
+node_modules/
+.next/
+out/
+build/
+coverage/
+
+# local data & workflow local world
+.data/
+.workflow-data/
+src/app/.well-known/
+
+# testing & debug
+playwright-report/
+test-results/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+/.swc

@@ -1,0 +1,274 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --color-bg: #faf7f2;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f2ece1;
+  --color-surface-inset: #eae2d4;
+
+  /* Ink (verified WCAG AA >= 5.1:1 on all surfaces) */
+  --color-ink: #1b1714;
+  --color-ink-muted: #574e46;
+  --color-ink-subtle: #61574e;
+
+  /* Borders & Rules */
+  --color-border: #ddd3c5;
+  --color-border-strong: #8c7f6f;
+  --color-gridline: #e9e1d5;
+
+  /* Brand Accent (Terracotta Awning) */
+  --color-accent: #b43714;
+  --color-accent-hover: #912b0e;
+  --color-accent-bg: #fbece6;
+  --color-accent-ink: #ffffff;
+
+  /* Semantic Financial Status */
+  --color-profit: #14683e;
+  --color-profit-bg: #e6f4ec;
+  --color-loss: #b42318;
+  --color-loss-bg: #fcebe9;
+  --color-warn: #8f5105;
+  --color-warn-bg: #fdf3df;
+
+  /* CVD-Validated 5-Slot Chart Palette (Light Surface #ffffff — ALL CHECKS PASS) */
+  --chart-1: #c2441b; /* Brattle Bao & Broth */
+  --chart-2: #1d6fa5; /* Square Bowl Express */
+  --chart-3: #c27e00; /* Revenue / Benchmark */
+  --chart-4: #0d7d57; /* Profit / Sold Units */
+  --chart-5: #7e46ba; /* The Gilded Ladle */
+
+  /* Shape & Elevation */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow-card: 0 1px 2px rgba(27, 23, 20, 0.05);
+  --shadow-elevated: 0 8px 24px rgba(27, 23, 20, 0.09);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    --color-bg: #12100e;
+    --color-surface: #1b1815;
+    --color-surface-alt: #25211c;
+    --color-surface-inset: #2e2923;
+
+    --color-ink: #f5efe6;
+    --color-ink-muted: #c2b8aa;
+    --color-ink-subtle: #9e9284;
+
+    --color-border: #363029;
+    --color-border-strong: #73685b;
+    --color-gridline: #2d2822;
+
+    --color-accent: #f27b57;
+    --color-accent-hover: #f79678;
+    --color-accent-bg: #361c14;
+    --color-accent-ink: #12100e;
+
+    --color-profit: #5cd693;
+    --color-profit-bg: #132e20;
+    --color-loss: #f87171;
+    --color-loss-bg: #331717;
+    --color-warn: #f0b84d;
+    --color-warn-bg: #30230d;
+
+    /* CVD-Validated 5-Slot Chart Palette (Dark Surface #1b1815 — ALL CHECKS PASS) */
+    --chart-1: #e46a45;
+    --chart-2: #4195dc;
+    --chart-3: #c98b14;
+    --chart-4: #1ca876;
+    --chart-5: #9f78e6;
+
+    --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35);
+    --shadow-elevated: 0 12px 32px rgba(0, 0, 0, 0.55);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-bg: #12100e;
+  --color-surface: #1b1815;
+  --color-surface-alt: #25211c;
+  --color-surface-inset: #2e2923;
+
+  --color-ink: #f5efe6;
+  --color-ink-muted: #c2b8aa;
+  --color-ink-subtle: #9e9284;
+
+  --color-border: #363029;
+  --color-border-strong: #73685b;
+  --color-gridline: #2d2822;
+
+  --color-accent: #f27b57;
+  --color-accent-hover: #f79678;
+  --color-accent-bg: #361c14;
+  --color-accent-ink: #12100e;
+
+  --color-profit: #5cd693;
+  --color-profit-bg: #132e20;
+  --color-loss: #f87171;
+  --color-loss-bg: #331717;
+  --color-warn: #f0b84d;
+  --color-warn-bg: #30230d;
+
+  --chart-1: #e46a45;
+  --chart-2: #4195dc;
+  --chart-3: #c98b14;
+  --chart-4: #1ca876;
+  --chart-5: #9f78e6;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-elevated: 0 12px 32px rgba(0, 0, 0, 0.55);
+}
+
+html,
+body {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+button,
+a,
+select,
+input,
+textarea,
+[role="tab"],
+[role="button"] {
+  touch-action: manipulation;
+}
+
+select,
+option {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.font-mono-ledger {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+.transcript-row {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 66px;
+}
+
+.broadsheet-rule {
+  border: 0;
+  border-top: 2px solid var(--color-ink);
+  position: relative;
+  height: 5px;
+}
+
+.broadsheet-rule::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 3px;
+  border-top: 1px solid var(--color-border-strong);
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+}
+
+.skip-link:focus-visible {
+  left: 1rem;
+  top: 1rem;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes ml-fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes ml-stamp-press {
+    from {
+      opacity: 0;
+      transform: scale(1.06);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes ml-pulse-dot {
+    0%,
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.45;
+      transform: scale(0.85);
+    }
+  }
+
+  .animate-fade-up {
+    animation: ml-fade-up 180ms ease-out both;
+  }
+
+  .animate-stamp {
+    animation: ml-stamp-press 180ms ease-out both;
+  }
+
+  .animate-live-dot {
+    animation: ml-pulse-dot 1.4s ease-in-out infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

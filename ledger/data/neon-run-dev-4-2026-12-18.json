@@ -1,0 +1,1 @@
+{"results":[{"model":"google/gemini-4-neon","total_cost":4.608972,"market_cost":4.484772,"input_tokens":411849,"output_tokens":72014,"cached_input_tokens":0,"cache_creation_input_tokens":0,"reasoning_tokens":144601,"request_count":276}]}

@@ -1,0 +1,82 @@
+{
+  "title": "What it costs to build the DSAIL final project",
+  "preparedFor": "Harvard Business School · DSAIL",
+  "preparedBy": "Vercel",
+  "students": 950,
+  "usageLevels": [
+    {
+      "id": "runs-5",
+      "label": "5 runs",
+      "runsMin": 5,
+      "runsMax": 5
+    },
+    {
+      "id": "runs-6-7",
+      "label": "6 to 7 runs",
+      "runsMin": 6,
+      "runsMax": 7
+    },
+    {
+      "id": "runs-8",
+      "label": "8 runs",
+      "runsMax": 8,
+      "runsMin": 8
+    }
+  ],
+  "openSessions": [],
+  "sessionNotes": {},
+  "passes": [
+    {
+      "id": "opus",
+      "number": 1,
+      "tier": "more-technical",
+      "name": "Claude Opus 5.5",
+      "builder": "Claude Code on Claude Opus 5.5",
+      "appModel": "anthropic/claude-opus-5.5",
+      "method": "phased",
+      "status": "complete",
+      "appUrl": "https://hbs-poc-opus.vercel.app"
+    },
+    {
+      "id": "neon",
+      "number": 2,
+      "tier": "power-user",
+      "name": "Gemini 4 Neon",
+      "builder": "Claude Code on Gemini 4 Neon, from one /goal prompt",
+      "appModel": "google/gemini-4-neon",
+      "method": "one-shot",
+      "status": "complete",
+      "appUrl": "https://hbs-poc-neon.vercel.app",
+      "note": "One session from one prompt, briefed to work like the strongest student in the class: tests and CI, pull requests with preview deploys, a polished UI, and the HBS test run at its heavy end, with 8 production runs on revised agent instructions."
+    },
+    {
+      "id": "astra",
+      "number": 4,
+      "tier": "less-technical",
+      "name": "GPT-6.3 Astra (one-shot)",
+      "builder": "Claude Code on GPT-6.3 Astra, from one /goal prompt",
+      "appModel": "openai/gpt-6.3-astra",
+      "method": "one-shot",
+      "status": "complete",
+      "appUrl": "https://hbs-poc-astra.vercel.app"
+    }
+  ],
+  "gatewayNote": "Gateway figures are what was billed. Claude Code's own estimates can run well below them: for the Opus building session, when it was first logged, about 9% lower, mostly because cache writes are counted differently; for the Astra one-shot session, $12.10 against Gateway's $21.71, about 44% lower. This report uses the Gateway figure.",
+  "tiers": [
+    {
+      "id": "less-technical",
+      "label": "Less technical",
+      "share": "About 70% of students"
+    },
+    {
+      "id": "more-technical",
+      "label": "More technical",
+      "share": "About 25% of students"
+    },
+    {
+      "id": "power-user",
+      "label": "Power user",
+      "share": "1–5% of students, modeled at both 1% and 5%"
+    }
+  ]
+}

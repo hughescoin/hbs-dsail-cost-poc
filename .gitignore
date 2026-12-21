@@ -1,0 +1,11 @@
+# Keys and local env files
+.env*
+!.env.example
+!.env.sample
+!.env.template
+# Build output and dependencies
+node_modules/
+.next/
+*.tsbuildinfo
+.vercel
+.DS_Store

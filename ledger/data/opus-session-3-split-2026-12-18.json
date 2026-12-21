@@ -1,0 +1,11 @@
+{
+  "what": "Split of the session-opus-3 Gateway tag between opus building work and later POC setup work that ran in the same Claude Code process after a /clear",
+  "gateway_total_usd": 51.15,
+  "gateway_file": "opus-session-3-2026-12-18.json",
+  "method": "Each transcript's tokens priced at AI Gateway list prices, then the Gateway total divided in proportion",
+  "transcripts": {
+    "fd574023-4538-46a0-ac82-de47c92319a3": {"work": "opus building and deploy", "window_utc": "2026-12-17T03:18Z to 2026-12-17T18:20Z", "list_price_estimate_usd": 29.77, "share": 0.653, "gateway_usd": 33.39},
+    "be8cdd00-c42b-43a9-afa4-6b5fc15f18af": {"work": "POC setup: astra and neon passes, GitHub publishing (not a pass, left out of sessions.csv)", "list_price_estimate_usd": 15.83, "share": 0.347, "gateway_usd": 17.76}
+  },
+  "note": "The setup share keeps growing until that Claude Code process exits; the opus share is fixed because its transcript ended at 2026-12-17T18:20Z."
+}

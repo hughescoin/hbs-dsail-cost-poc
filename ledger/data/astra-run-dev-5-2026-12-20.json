@@ -1,0 +1,113 @@
+{
+  "runId": "dev-5",
+  "start": "2026-12-16",
+  "end": "2026-12-20",
+  "pulledAt": "2026-12-21T03:17:31.236Z",
+  "byModel": {
+    "results": [
+      {
+        "model": "openai/gpt-6.3-astra",
+        "total_cost": 1.471016,
+        "market_cost": 1.341416,
+        "input_tokens": 113922,
+        "output_tokens": 10751,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 0,
+        "request_count": 288
+      }
+    ]
+  },
+  "byTag": {
+    "results": [
+      {
+        "tag": "agent-buyer",
+        "total_cost": 0.71541,
+        "market_cost": 0.64836,
+        "input_tokens": 54520,
+        "output_tokens": 5305,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 0,
+        "request_count": 149
+      },
+      {
+        "tag": "agent-competitor",
+        "total_cost": 0.026892,
+        "market_cost": 0.024192,
+        "input_tokens": 1604,
+        "output_tokens": 284,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 0,
+        "request_count": 6
+      },
+      {
+        "tag": "agent-pricing",
+        "total_cost": 0.028876,
+        "market_cost": 0.026176,
+        "input_tokens": 1712,
+        "output_tokens": 312,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 0,
+        "request_count": 6
+      },
+      {
+        "tag": "agent-seller",
+        "total_cost": 0.699838,
+        "market_cost": 0.642688,
+        "input_tokens": 56086,
+        "output_tokens": 4850,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 0,
+        "request_count": 127
+      },
+      {
+        "tag": "env-development",
+        "total_cost": 1.471016,
+        "market_cost": 1.341416,
+        "input_tokens": 113922,
+        "output_tokens": 10751,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 0,
+        "request_count": 288
+      },
+      {
+        "tag": "hbs-poc",
+        "total_cost": 1.471016,
+        "market_cost": 1.341416,
+        "input_tokens": 113922,
+        "output_tokens": 10751,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 0,
+        "request_count": 288
+      },
+      {
+        "tag": "pass-astra",
+        "total_cost": 1.471016,
+        "market_cost": 1.341416,
+        "input_tokens": 113922,
+        "output_tokens": 10751,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 0,
+        "request_count": 288
+      },
+      {
+        "tag": "run-dev-5",
+        "total_cost": 1.471016,
+        "market_cost": 1.341416,
+        "input_tokens": 113922,
+        "output_tokens": 10751,
+        "cached_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "reasoning_tokens": 0,
+        "request_count": 288
+      }
+    ]
+  }
+}
